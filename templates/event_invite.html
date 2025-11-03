@@ -1,0 +1,31 @@
+<!-- subject: 🛍️ {{ name }}, your {{ discount }} shopping reward awaits! -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font-family:'Open Sans', sans-serif; background:#fff; margin:0; color:#444; }
+    .container { max-width:600px; margin:auto; background:#fff0f6; border-radius:10px; overflow:hidden; border:1px solid #f8c1d1; }
+    .header { background:linear-gradient(135deg,#ff4b8b,#ffb5c2); color:white; text-align:center; padding:40px 20px; }
+    .content { padding:30px; }
+    .btn { background:#ff4b8b; color:white; padding:14px 28px; border-radius:8px; text-decoration:none; font-weight:bold; }
+    .footer { text-align:center; padding:20px; color:#888; font-size:12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Special {{ discount }} OFF</h1>
+      <p>Shop your favorites before {{ expiry }}</p>
+    </div>
+    <div class="content">
+      <p>Hey {{ name }},</p>
+      <p>We’ve picked something special for you — enjoy a <strong>{{ discount }}</strong> discount when you shop today!</p>
+      <p><a href="{{ link }}" class="btn">Shop Now</a></p>
+    </div>
+    <div class="footer">
+      <p>© 2025 Dasi.click. All rights reserved.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!-- subject: ✨ A limited {{ discount }} off just for you, {{ name }} -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font-family:'Montserrat', sans-serif; margin:0; background:#121212; color:#f5f5f5; }
+    .container { max-width:600px; margin:auto; background:#1e1e1e; border:1px solid #333; border-radius:10px; overflow:hidden; }
+    .header { background:linear-gradient(90deg,#b993d6,#8ca6db); text-align:center; padding:40px 20px; color:#fff; }
+    .content { padding:30px; color:#ddd; }
+    .btn { display:inline-block; background:#ffcc00; color:#000; padding:14px 30px; border-radius:6px; text-decoration:none; font-weight:bold; }
+    .footer { text-align:center; font-size:12px; color:#aaa; padding:20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Exclusive Member Reward</h1>
+      <p>{{ discount }} Off Just for You</p>
+    </div>
+    <div class="content">
+      <p>Hello {{ name }},</p>
+      <p>We’re giving our top customers something special — enjoy <strong>{{ discount }}</strong> off your next order before {{ expiry }}.</p>
+      <a href="{{ link }}" class="btn">Redeem Your Reward</a>
+    </div>
+    <div class="footer">
+      <p>Thank you for choosing Dasi.click 💛</p>
+    </div>
+  </div>
+</body>
+</html>
